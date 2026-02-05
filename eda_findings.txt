@@ -1,0 +1,6 @@
+Key Findings:
+Missing Values: None
+Outliers in Math: 16
+Correlations: G3    1.000000
+G2    0.918548
+G1    0.826387
